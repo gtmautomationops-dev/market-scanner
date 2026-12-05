@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-11-28T02:53:03.715679+00:00",
-  "combined_pnl": -458.56,
-  "combined_return_pct": -4.59,
-  "week_pnl": 546.53,
-  "week_from": "2026-11-20",
-  "spy_return_pct": -3.01,
+  "run_at": "2026-12-05T02:35:36.987390+00:00",
+  "combined_pnl": -356.82,
+  "combined_return_pct": -3.57,
+  "week_pnl": 42.79,
+  "week_from": "2026-11-27",
+  "spy_return_pct": 0.03,
   "my_picks_pnl": 0.0,
-  "momentum_pnl": -458.56
+  "momentum_pnl": -356.82
 }
