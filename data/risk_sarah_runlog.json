@@ -1,13 +1,12 @@
 {
-  "run_at": "2026-12-03T20:18:38.925006+00:00",
+  "run_at": "2026-12-05T02:05:42.335497+00:00",
   "positions_reviewed": 3,
   "alerts": 0,
-  "watches": 5,
-  "momentum_drawdown_pct": -5.65,
+  "watches": 4,
+  "momentum_drawdown_pct": -5.46,
   "items": [
     "watch:ABBV:near_stop",
     "watch:ABBV:concentration",
-    "watch:DCBO.TO:near_target",
     "watch:DCBO.TO:concentration",
     "watch:POW.TO:stale"
   ],
