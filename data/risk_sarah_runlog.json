@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-11T09:52:37.424946+00:00",
+  "run_at": "2026-12-12T10:18:59.785869+00:00",
   "positions_reviewed": 3,
   "alerts": 0,
   "watches": 3,
-  "momentum_drawdown_pct": -4.55,
+  "momentum_drawdown_pct": -5.5,
   "items": [
     "watch:ABBV:concentration",
     "watch:BOX:concentration",
