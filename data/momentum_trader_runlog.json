@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-16T09:09:27.039069+00:00",
+  "run_at": "2026-12-16T21:52:41.038373+00:00",
   "risk_profile": "normal",
   "actions": [],
   "errors": [],
-  "equity": 9565.84,
+  "equity": 9568.1,
   "cash": 2982.58,
   "open_positions": 3,
   "closed_this_run": 0
