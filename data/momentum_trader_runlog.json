@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-17T01:20:52.730791+00:00",
+  "run_at": "2026-12-17T18:34:18.505886+00:00",
   "risk_profile": "normal",
   "actions": [
-    "SELL ABBV \u2014 trailing stop +7.9%"
+    "BUY DCBO.TO 54sh @ $50.54 (score 12.5)"
   ],
   "errors": [],
-  "equity": 9510.17,
-  "cash": 5507.35,
-  "open_positions": 2,
-  "closed_this_run": 1
+  "equity": 9572.3,
+  "cash": 2778.19,
+  "open_positions": 3,
+  "closed_this_run": 0
 }
