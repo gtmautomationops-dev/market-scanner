@@ -1,16 +1,15 @@
 {
-  "run_at": "2026-12-17T01:07:13.583223+00:00",
+  "run_at": "2026-12-17T23:06:56.766286+00:00",
   "positions_reviewed": 3,
-  "alerts": 1,
+  "alerts": 0,
   "watches": 4,
-  "momentum_drawdown_pct": -6.19,
+  "momentum_drawdown_pct": -6.15,
   "items": [
-    "alert:ABBV:stop_breached",
-    "watch:ABBV:concentration",
     "watch:BOX:near_stop",
     "watch:BOX:concentration",
+    "watch:DCBO.TO:concentration",
     "watch:POW.TO:stale"
   ],
   "notify_level": "alert",
-  "emailed": true
+  "emailed": false
 }
