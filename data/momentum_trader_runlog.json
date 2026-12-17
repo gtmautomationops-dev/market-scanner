@@ -1,11 +1,9 @@
 {
-  "run_at": "2026-12-17T18:34:18.505886+00:00",
+  "run_at": "2026-12-17T23:28:28.260499+00:00",
   "risk_profile": "normal",
-  "actions": [
-    "BUY DCBO.TO 54sh @ $50.54 (score 12.5)"
-  ],
+  "actions": [],
   "errors": [],
-  "equity": 9572.3,
+  "equity": 9551.19,
   "cash": 2778.19,
   "open_positions": 3,
   "closed_this_run": 0
