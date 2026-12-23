@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-22T23:58:10.139929+00:00",
+  "run_at": "2026-12-23T23:52:12.635384+00:00",
   "positions_reviewed": 3,
   "alerts": 0,
   "watches": 3,
-  "momentum_drawdown_pct": -3.63,
+  "momentum_drawdown_pct": -3.37,
   "items": [
     "watch:BOX:concentration",
     "watch:DCBO.TO:concentration",
