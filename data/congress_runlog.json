@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-26T02:52:26.388350+00:00",
+  "run_at": "2026-12-29T00:26:16.974414+00:00",
   "first_run": false,
-  "since": "2026-12-16",
-  "ptrs_in_window": 13,
+  "since": "2026-12-19",
+  "ptrs_in_window": 5,
   "filings_stored": 0,
   "trades_stored": 0,
-  "skipped_duplicate": 13,
+  "skipped_duplicate": 5,
   "unparseable_pdfs": 0,
   "unmatched_members": 0,
   "errors": []
